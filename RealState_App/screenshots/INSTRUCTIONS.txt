@@ -1,0 +1,47 @@
+📸 SCREENSHOTS FOLDER
+=====================
+
+This folder is for storing app screenshots to display in the README.md file.
+
+📋 REQUIRED SCREENSHOTS:
+------------------------
+
+Please add the following screenshots with these EXACT filenames:
+
+1. signin.png           - Sign in screen
+2. signup.png           - Sign up screen  
+3. properties.png       - Properties list page
+4. details.png          - Property details page
+5. map.png              - Map view showing property location
+6. explore.png          - Explore/search page
+7. filters.png          - Filter options (developer/zone selection)
+8. results.png          - Search results after filtering
+9. mongodb-collections.png - MongoDB Atlas collections view
+10. mongodb-data.png    - Sample data in MongoDB Atlas
+
+📱 HOW TO TAKE SCREENSHOTS:
+----------------------------
+
+Mobile App (Expo):
+- Run the app with: npx expo start
+- Press 'w' for web browser, or scan QR code for mobile
+- Navigate to each screen and take screenshots
+- On Windows: Windows + Shift + S (Snipping Tool)
+- Save files to this folder with exact names above
+
+MongoDB Atlas:
+- Open your MongoDB Atlas dashboard
+- Go to Collections view
+- Take screenshot of the collections list
+- Take screenshot showing sample data in Units collection
+
+💡 TIP:
+-------
+After adding screenshots, the README.md will automatically display them!
+No need to edit the README - just save images with correct names.
+
+✅ RECOMMENDED IMAGE SIZE:
+--------------------------
+- Width: 400-800px
+- Format: PNG (best quality) or JPG
+- Keep file size under 1MB per image
